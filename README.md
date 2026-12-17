@@ -14,3 +14,4 @@ python depense_json.py
 2. Afficher les dépenses
 3. Calculer le total
 4. Quitter le programme
+classement par catégorie
